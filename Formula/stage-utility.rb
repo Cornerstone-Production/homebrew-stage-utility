@@ -10,7 +10,7 @@
 class StageUtility < Formula
   desc "Stage monitors driven by Planning Center and the gear you already run"
   homepage "https://github.com/Cornerstone-Production/Stage-Utility"
-  version "1.28.1"
+  version "1.29.0"
   license "GPL-3.0-or-later"
 
   # Each archive already contains a Node runtime, so nothing is built. ffmpeg is
@@ -20,22 +20,22 @@ class StageUtility < Formula
   on_macos do
     on_arm do
       url "https://github.com/Cornerstone-Production/Stage-Utility/releases/download/v#{version}/stage-utility-#{version}-darwin-arm64.tar.gz"
-      sha256 "16044d180cf16409bb4c2ab83c7460e259066b2bca2fb5ce6ca6d57aade41001"
+      sha256 "2c448778e4340ae093d556e5cc235152a44d2dd5812b93b54cbba6d5761f3f75"
     end
     on_intel do
       url "https://github.com/Cornerstone-Production/Stage-Utility/releases/download/v#{version}/stage-utility-#{version}-darwin-x64.tar.gz"
-      sha256 "462d1c5dca02fc2846893a83101455ed7af498e332aeca8e72338bda95dae11b"
+      sha256 "cfabd68f289cd18fe9edfef7598c3cf78d09b1a9c5f64fc0d461fb63b2901c72"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/Cornerstone-Production/Stage-Utility/releases/download/v#{version}/stage-utility-#{version}-linux-arm64.tar.gz"
-      sha256 "e81dbc79c3bd6a87d3086e1518ca85a0b66cce978d180739a9f4a116ad54f984"
+      sha256 "c75161521e2405008539b2a8905dc8c5c23145fdbb4a8fabab29c324bda80738"
     end
     on_intel do
       url "https://github.com/Cornerstone-Production/Stage-Utility/releases/download/v#{version}/stage-utility-#{version}-linux-x64.tar.gz"
-      sha256 "98c9af241cac819d5528d3b0fa28a9b9c9d7fba1ac3a21aca92ea0316a138de8"
+      sha256 "08deeec3c5e9f0f47baa28d613851de8654171266925ade1cc4f8c2e7c5919d7"
     end
   end
 
