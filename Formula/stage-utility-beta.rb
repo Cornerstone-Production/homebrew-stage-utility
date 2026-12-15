@@ -11,7 +11,7 @@ class StageUtilityBeta < Formula
   # Generated from stage-utility.rb - do not edit by hand.
   desc "Stage monitors driven by Planning Center and the gear you already run"
   homepage "https://github.com/Cornerstone-Production/Stage-Utility"
-  version "1.31.0-beta.4"
+  version "1.31.0-beta.5"
   conflicts_with "stage-utility", because: "both install a stage-utility binary"
   license "GPL-3.0-or-later"
 
@@ -22,22 +22,22 @@ class StageUtilityBeta < Formula
   on_macos do
     on_arm do
       url "https://github.com/Cornerstone-Production/Stage-Utility/releases/download/v#{version}/stage-utility-#{version}-darwin-arm64.tar.gz"
-      sha256 "1dc39bf141afbc59d2bb3aa062de0301a5d8a9f5e31e49abba6796a23e35f6a5"
+      sha256 "c347b39cb2be22964c792493682bc1506e86c637560d6ef71e78867f1ad0e469"
     end
     on_intel do
       url "https://github.com/Cornerstone-Production/Stage-Utility/releases/download/v#{version}/stage-utility-#{version}-darwin-x64.tar.gz"
-      sha256 "947a8b54d0441b285b4c56d88890114f41e87b6e67119e82b8920b9541ce1d3d"
+      sha256 "fdbc301866a7b651c7bdcaf37c7476238aed5399b4767b4ac6980343b6436cfb"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/Cornerstone-Production/Stage-Utility/releases/download/v#{version}/stage-utility-#{version}-linux-arm64.tar.gz"
-      sha256 "654e0fb9d1a0bae8c97fd943c4a20a07993be1cb0abadb5ecd8b76065c94eadb"
+      sha256 "83ca224f45d63714e313e8aed6766917fbedd68480cd09169da7b9b017c9c744"
     end
     on_intel do
       url "https://github.com/Cornerstone-Production/Stage-Utility/releases/download/v#{version}/stage-utility-#{version}-linux-x64.tar.gz"
-      sha256 "3c6f436731ff5715e0e6288cbe096968d2efe3a68f2dc52f7fa17b8c0305fd50"
+      sha256 "a83a012f321e67257a61811d79abdd0f6027a48be9b498b14422d95e58d65f5c"
     end
   end
 
