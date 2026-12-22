@@ -1,8 +1,10 @@
 # Homebrew formula for Stage Utility.
 #
-# Lives here so it is versioned with the code it installs, and is copied into the
-# tap repository by .github/workflows/release.yml on every release. Editing it by
-# hand in the tap will be overwritten — change it here.
+# Lives here so it is versioned with the code it installs. Every release renders it
+# into the tap repository (scripts/update-homebrew-formula.ts, run by
+# .github/workflows/release.yml), with that release's version and checksums, except
+# that a tap already at a higher stable version is left alone. An edit made by hand
+# in the tap is overwritten by the next release — change it here.
 #
 #   brew tap Cornerstone-Production/stage-utility
 #   brew install stage-utility
@@ -11,7 +13,7 @@ class StageUtilityBeta < Formula
   # Generated from stage-utility.rb - do not edit by hand.
   desc "Stage monitors driven by Planning Center and the gear you already run"
   homepage "https://github.com/Cornerstone-Production/Stage-Utility"
-  version "1.31.1-beta.1"
+  version "1.31.1-beta.2"
   conflicts_with "stage-utility", because: "both install a stage-utility binary"
   license "GPL-3.0-or-later"
 
@@ -22,22 +24,22 @@ class StageUtilityBeta < Formula
   on_macos do
     on_arm do
       url "https://github.com/Cornerstone-Production/Stage-Utility/releases/download/v#{version}/stage-utility-#{version}-darwin-arm64.tar.gz"
-      sha256 "a81d2cbfe068c2d3ef86333fb137e157de55542b53e09bcaed8ac0a9ae38b1b4"
+      sha256 "35da7a93f6bf0e09c26ecaa50c86f4c1391c4c22e0bc61b540dae141049997e2"
     end
     on_intel do
       url "https://github.com/Cornerstone-Production/Stage-Utility/releases/download/v#{version}/stage-utility-#{version}-darwin-x64.tar.gz"
-      sha256 "dd0988494b238a6fa727728ab1740f7ebafc537975c069b2926a866a7289b310"
+      sha256 "46e7b2d485d4faba2b332bfa2dca9c877db61ff5bec1eaf44cf40390e499da3e"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/Cornerstone-Production/Stage-Utility/releases/download/v#{version}/stage-utility-#{version}-linux-arm64.tar.gz"
-      sha256 "7c37eceac05b390abbd2b0fe92c3b8c58cb3a51b2561cd9c6ab3ca235aed9aba"
+      sha256 "8688923bf46e7764dfb1bbdd7586564fbad731935f7b7755b8c6c3bd567fdae7"
     end
     on_intel do
       url "https://github.com/Cornerstone-Production/Stage-Utility/releases/download/v#{version}/stage-utility-#{version}-linux-x64.tar.gz"
-      sha256 "d38d078e184502e448173264e8448ed634005eeeb79f8bdd8b9673697996472c"
+      sha256 "f97c3356706fd8ac61e2a0bb3f3b92e3f785cc67d3ed589cb9bd4becc25ca8e7"
     end
   end
 
